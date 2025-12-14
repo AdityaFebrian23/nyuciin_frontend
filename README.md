@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # nyuciin
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# nyuciin_frontend
+>>>>>>> ab3ee8ea5b074945487384585d02f9822fc81a93
